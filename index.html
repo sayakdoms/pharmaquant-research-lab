@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PharmaQuant Research Lab</title>
+  <meta name="description" content="Integrated MATLAB + Python pharmaceutical equity research platform with quantitative finance, fundamentals, valuation, Monte Carlo robustness, stochastic simulation and model governance." />
+  <style>
+    :root {
+      --bg:#07111f; --panel:#0d1b2f; --panel2:#11243f; --text:#eaf2ff; --muted:#9fb0c8;
+      --accent:#69a7ff; --accent2:#7fe7c4; --line:#223a5d; --white:#fff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,#07111f 0%,#0b1626 100%);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1180px,92vw);margin:auto}
+    .hero{padding:72px 0 46px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 85% 10%,rgba(105,167,255,.18),transparent 34%)}
+    .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+    h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:14px 0 18px;letter-spacing:-.04em}
+    .lead{max-width:880px;color:var(--muted);font-size:20px;line-height:1.6}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+    .badge{padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(17,36,63,.72);font-size:13px;color:#dce9fb}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .btn{padding:13px 18px;border-radius:10px;font-weight:700;border:1px solid var(--line)}
+    .btn.primary{background:var(--accent);color:#06111f;border-color:var(--accent)}
+    .btn.secondary{background:#10213a}
+    section{padding:54px 0}
+    h2{font-size:32px;margin:0 0 12px;letter-spacing:-.02em}
+    .sub{color:var(--muted);margin-bottom:28px;line-height:1.6}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 16px 40px rgba(0,0,0,.18)}
+    .metric{font-size:30px;font-weight:800;margin:8px 0 4px}.label{color:var(--muted);font-size:13px}.small{font-size:13px;color:var(--muted);line-height:1.5}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.image-card img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.pillar{padding:18px;border-radius:14px;background:#0c1a2d;border:1px solid var(--line)}
+    .pillar b{display:block;margin-bottom:7px}.pillar span{color:var(--muted);font-size:14px;line-height:1.5}
+    .timeline{display:grid;gap:12px}.step{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+    .step strong{color:var(--accent2)}.step div:last-child{color:var(--muted);line-height:1.55}
+    footer{padding:34px 0 50px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.pillars{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.grid,.pillars{grid-template-columns:1fr}.step{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">MATLAB × Python × Quantitative Equity Research</div>
+      <h1>PharmaQuant<br/>Research Lab</h1>
+      <p class="lead">A multi-layer Indian pharmaceutical equity research platform combining quantitative finance, peer fundamentals, valuation regimes, analyst expectations, Monte Carlo ranking robustness, stochastic simulation, explainability, and explicit model governance.</p>
+      <div class="badges">
+        <span class="badge">MATLAB R2026a</span><span class="badge">Python 3.10</span><span class="badge">Streamlit</span><span class="badge">Plotly</span><span class="badge">100k Monte Carlo</span><span class="badge">111 / 111 QA checks passed</span><span class="badge">Governance 93.9 / 100</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/sayakdoms/pharmaquant-research-lab">View GitHub Repository</a>
+        <a class="btn secondary" href="dashboard/PharmaQuant_Interactive_Research_Dashboard.html">Open Executive Dashboard</a>
+        <a class="btn secondary" href="docs/methodology.md">Read Methodology</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>Executive research snapshot</h2>
+        <p class="sub">Independent research lenses are kept separate before integration so disagreement remains visible instead of being averaged away.</p>
+        <div class="grid">
+          <div class="card"><div class="label">Integrated leader</div><div class="metric">Sun Pharma</div><div class="small">76.6 / 100</div></div>
+          <div class="card"><div class="label">Forward expectations</div><div class="metric">92.9</div><div class="small">Sun Pharma / 100</div></div>
+          <div class="card"><div class="label">Analyst consensus leader</div><div class="metric">Glenmark</div><div class="small">90.9 / 100</div></div>
+          <div class="card"><div class="label">Final governance</div><div class="metric">93.9</div><div class="small">Strong / Publication Ready</div></div>
+          <div class="card"><div class="label">Glenmark quant score</div><div class="metric">100</div><div class="small">Historical quant performance / 100</div></div>
+          <div class="card"><div class="label">Monte Carlo leader</div><div class="metric">83.3%</div><div class="small">Sun Pharma Rank #1 probability</div></div>
+          <div class="card"><div class="label">Preferred stochastic model</div><div class="metric" style="font-size:23px">Empirical Bootstrap</div><div class="small">Selected after four-model comparison</div></div>
+          <div class="card"><div class="label">Post-simulation QA</div><div class="metric">44 / 44</div><div class="small">All checks passed</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap two">
+        <div class="card image-card">
+          <h2>Executive dashboard</h2>
+          <p class="sub">MATLAB summary layer for performance, portfolio, risk, and governance.</p>
+          <img src="figures/50_Final_MATLAB_Executive_Dashboard.png" alt="PharmaQuant MATLAB Executive Dashboard" />
+        </div>
+        <div class="card image-card">
+          <h2>Research architecture</h2>
+          <p class="sub">The platform deliberately separates the quant engine, research intelligence, robustness, and governance layers.</p>
+          <img src="figures/51_MATLAB_Research_Architecture.png" alt="PharmaQuant Research Architecture" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Research stack</h2>
+        <p class="sub">The project was built as an auditable research system rather than a single black-box score.</p>
+        <div class="pillars">
+          <div class="pillar"><b>Quantitative Finance</b><span>Returns, beta replication, portfolio optimization, OOS backtesting, turnover and transaction costs.</span></div>
+          <div class="pillar"><b>Tail Risk</b><span>VaR/ES, coverage tests, ARCH diagnostics, GARCH, Student-t GARCH and filtered historical simulation.</span></div>
+          <div class="pillar"><b>Fundamentals</b><span>Peer growth, margins, ROE/ROCE, R&D intensity, leverage and forward expectations.</span></div>
+          <div class="pillar"><b>Valuation</b><span>P/E, EV/EBITDA, EV/Sales and P/B historical regimes, percentiles and rerating diagnostics.</span></div>
+          <div class="pillar"><b>Robustness</b><span>Scenario vulnerability, random-weight Monte Carlo, pairwise outranking, convergence and explainability.</span></div>
+          <div class="pillar"><b>Stochastic Governance</b><span>Gaussian, Student-t, winsorized Gaussian and empirical-bootstrap comparison with explicit rejection criteria.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Model evolution</h2>
+        <p class="sub">One of the defining design choices was to reject weak specifications instead of forcing them into the final product.</p>
+        <div class="timeline">
+          <div class="step"><strong>Baseline</strong><div>Integrated quant + fundamental model built from transparent peer-percentile pillars.</div></div>
+          <div class="step"><strong>Stress</strong><div>Bear/base/bull scenarios tested fundamental and valuation sensitivity.</div></div>
+          <div class="step"><strong>Monte Carlo</strong><div>20,000 randomized-weight simulations challenged ranking dependence on subjective research weights.</div></div>
+          <div class="step"><strong>Convergence</strong><div>100,000 simulations confirmed that Rank-1 leadership probabilities were numerically stable.</div></div>
+          <div class="step"><strong>Rejected model</strong><div>The initial Gaussian stochastic engine produced excessive clipping and was flagged for review.</div></div>
+          <div class="step"><strong>Model comparison</strong><div>Gaussian, Student-t, winsorized Gaussian and empirical bootstrap were compared under explicit governance criteria.</div></div>
+          <div class="step"><strong>Final engine</strong><div>Empirical Bootstrap selected; clipping reduced to 7.58% and valuation mean reversion stress-tested at 25%, 50% and 75%.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap two">
+        <div class="card">
+          <h2>Key interpretation</h2>
+          <p class="sub">Glenmark demonstrates why a multi-lens framework matters.</p>
+          <p class="small">It combines a 100/100 historical quant-performance score and very strong analyst sentiment with weaker relative integrated positioning once risk, profitability, balance sheet, valuation, and forward expectations are included. The final stochastic work further shows that the research-score distribution is considerably more stable than scenario-implied price outcomes.</p>
+        </div>
+        <div class="card">
+          <h2>Research guardrails</h2>
+          <p class="small">PharmaQuant does not treat historical performance as a forecast, analyst targets as guaranteed outcomes, stochastic price distributions as objective market probabilities, or integrated scores as buy/sell recommendations. Raw proprietary Bloomberg source material is intentionally excluded from the public repository.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Built by <strong>Sayak Pranab Ghosh</strong> · Department of Management Studies, IIT Roorkee · PharmaQuant Research Lab</div>
+  </footer>
+</body>
+</html>
