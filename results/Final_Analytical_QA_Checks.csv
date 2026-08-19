@@ -1,0 +1,68 @@
+Category,Check,Status,Observed,Expected
+File Integrity,DataReadiness exists,PASS,Python_Data_Readiness_Scorecard.csv,File must exist
+File Integrity,IntegratedMaster exists,PASS,Integrated_Quant_Fundamental_Master.csv,File must exist
+File Integrity,IntegratedScorecard exists,PASS,Integrated_Research_Scorecard.csv,File must exist
+File Integrity,Expectations exists,PASS,Consensus_Expectations_Intelligence.csv,File must exist
+File Integrity,Consensus exists,PASS,Consensus_Visualization_Master.csv,File must exist
+File Integrity,ValuationComposite exists,PASS,Glenmark_Composite_Valuation_Regime.csv,File must exist
+File Integrity,ScenarioRobustness exists,PASS,Glenmark_Fundamental_Valuation_Robustness.csv,File must exist
+File Integrity,MonteCarloSystem exists,PASS,Monte_Carlo_Ranking_System_Summary.csv,File must exist
+File Integrity,MonteCarloRanks exists,PASS,Monte_Carlo_Rank_Probabilities.csv,File must exist
+File Integrity,MonteCarloRobustness exists,PASS,Monte_Carlo_Ranking_Robustness.csv,File must exist
+File Integrity,Explainability exists,PASS,Integrated_Ranking_Explainability_Summary.csv,File must exist
+File Integrity,RankStability exists,PASS,Integrated_Rank_Stability.csv,File must exist
+File Integrity,ScenarioRanks exists,PASS,Glenmark_Scenario_Rank_Impact.csv,File must exist
+File Integrity,ConsensusValidation exists,PASS,Consensus_Snapshot_Validation.csv,File must exist
+Company Coverage,Integrated Master contains all 5 peers,PASS,"['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']","['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']"
+Company Coverage,Expectations contains all 5 peers,PASS,"['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']","['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']"
+Company Coverage,Consensus contains all 5 peers,PASS,"['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']","['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']"
+Company Coverage,Monte Carlo Robustness contains all 5 peers,PASS,"['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']","['Cipla', ""Dr Reddy's"", 'Glenmark', 'Lupin', 'Sun Pharma']"
+Structural Integrity,Integrated Master has no duplicate company rows,PASS,0,0
+Structural Integrity,Expectations has no duplicate company rows,PASS,0,0
+Structural Integrity,Consensus has no duplicate company rows,PASS,0,0
+Structural Integrity,Monte Carlo Robustness has no duplicate company rows,PASS,0,0
+Score Validation,GrowthScore within 0-100,PASS,45.000 to 80.000,0 <= score <= 100
+Score Validation,ProfitabilityScore within 0-100,PASS,40.000 to 93.333,0 <= score <= 100
+Score Validation,BalanceSheetScore within 0-100,PASS,30.000 to 90.000,0 <= score <= 100
+Score Validation,IntegratedValuationScore within 0-100,PASS,25.000 to 100.000,0 <= score <= 100
+Score Validation,QuantPerformanceScore within 0-100,PASS,20.000 to 100.000,0 <= score <= 100
+Score Validation,RiskScore within 0-100,PASS,26.667 to 86.667,0 <= score <= 100
+Score Validation,IntegratedResearchScore within 0-100,PASS,46.417 to 76.583,0 <= score <= 100
+Ranking Integrity,Integrated ranks reproduce from scores,PASS,"[1, 2, 3, 5, 4]","[1, 2, 3, 5, 4]"
+Governance Integrity,Model confidence is system-level and consistent,PASS,90.73963968186028,Same governance score for all peers
+Consensus Integrity,Glenmark: Buy+Hold+Sell = AnalystCount,PASS,11.0,11.0
+Consensus Integrity,Glenmark: recommendation shares sum to 1,PASS,1.0,1.0
+Consensus Integrity,Glenmark: target-price upside formula,PASS,0.0486073752711495,0.048607375271149555
+Consensus Integrity,Sun Pharma: Buy+Hold+Sell = AnalystCount,PASS,41.0,41.0
+Consensus Integrity,Sun Pharma: recommendation shares sum to 1,PASS,1.0,1.0
+Consensus Integrity,Sun Pharma: target-price upside formula,PASS,0.1676390592501733,0.1676390592501733
+Consensus Integrity,Cipla: Buy+Hold+Sell = AnalystCount,PASS,41.0,41.0
+Consensus Integrity,Cipla: recommendation shares sum to 1,PASS,1.0,1.0
+Consensus Integrity,Cipla: target-price upside formula,PASS,0.0590594647473972,0.059059464747397206
+Consensus Integrity,Dr Reddy's: Buy+Hold+Sell = AnalystCount,PASS,42.0,42.0
+Consensus Integrity,Dr Reddy's: recommendation shares sum to 1,PASS,0.9999999999999998,1.0
+Consensus Integrity,Dr Reddy's: target-price upside formula,PASS,0.0660247709535122,0.06602477095351222
+Consensus Integrity,Lupin: Buy+Hold+Sell = AnalystCount,PASS,41.0,41.0
+Consensus Integrity,Lupin: recommendation shares sum to 1,PASS,1.0,1.0
+Consensus Integrity,Lupin: target-price upside formula,PASS,0.1276164874551972,0.12761648745519727
+Source Validation,All manually transcribed Bloomberg consensus rows validated,PASS,5,5
+Valuation Integrity,Historical attractiveness = 100 - percentile,PASS,29.932432432432435,29.932432432432435
+Scenario Integrity,Phase 08 Base score matches integrated Glenmark score,PASS,49.98986486486485,49.98986486486485
+Monte Carlo Integrity,Phase 09 base-score replication passes,PASS,PASS; error=7.1054273576e-15,PASS with error <= 1e-8
+Monte Carlo Integrity,Sun Pharma: rank probabilities sum to 1,PASS,1.0,1.0
+Monte Carlo Integrity,Lupin: rank probabilities sum to 1,PASS,0.9999999999999999,1.0
+Monte Carlo Integrity,Cipla: rank probabilities sum to 1,PASS,1.0,1.0
+Monte Carlo Integrity,Dr Reddy's: rank probabilities sum to 1,PASS,1.0,1.0
+Monte Carlo Integrity,Glenmark: rank probabilities sum to 1,PASS,1.0,1.0
+Monte Carlo Integrity,Monte Carlo simulation count sufficient,PASS,20000,">= 10,000"
+Presentation Integrity,P12_Integrated_Research_Ranking.html exists,PASS,P12_Integrated_Research_Ranking.html,HTML figure exists
+Presentation Integrity,P16_Integrated_Rank_Sensitivity.html exists,PASS,P16_Integrated_Rank_Sensitivity.html,HTML figure exists
+Presentation Integrity,P22_Target_Price_Upside.html exists,PASS,P22_Target_Price_Upside.html,HTML figure exists
+Presentation Integrity,P24_Analyst_Consensus_vs_Integrated_Research.html exists,PASS,P24_Analyst_Consensus_vs_Integrated_Research.html,HTML figure exists
+Presentation Integrity,P26_Glenmark_Scenario_Score_Impact.html exists,PASS,P26_Glenmark_Scenario_Score_Impact.html,HTML figure exists
+Presentation Integrity,P28_Glenmark_Score_Sensitivity_Heatmap.html exists,PASS,P28_Glenmark_Score_Sensitivity_Heatmap.html,HTML figure exists
+Presentation Integrity,P31_Monte_Carlo_Rank_Probability_Heatmap.html exists,PASS,P31_Monte_Carlo_Rank_Probability_Heatmap.html,HTML figure exists
+Presentation Integrity,P33_Monte_Carlo_Score_Distributions.html exists,PASS,P33_Monte_Carlo_Score_Distributions.html,HTML figure exists
+Presentation Integrity,P35_Integrated_Score_Contribution_Decomposition.html exists,PASS,P35_Integrated_Score_Contribution_Decomposition.html,HTML figure exists
+Presentation Integrity,P36_Ranking_Driver_Explainability_Heatmap.html exists,PASS,P36_Ranking_Driver_Explainability_Heatmap.html,HTML figure exists
+Presentation Integrity,Phase 06 dashboard exists,PASS,PharmaQuant_Interactive_Research_Dashboard.html,Dashboard HTML exists

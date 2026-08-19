@@ -1,0 +1,6 @@
+ResearchLayer,SelectedApproach,Reason
+Beta estimation,2Y Weekly NIFTY Pharma beta,Closest independent Bloomberg replication
+Portfolio covariance,Sample + shrinkage sensitivity,Shrinkage improves conditioning; sample remains OOS competitive
+Portfolio implementation,Rolling Sample Max Sharpe,Highest realized OOS CAGR among portfolio strategies
+Volatility forecasting,EWMA / GARCH conditional comparison,Conditional volatility materially improves constant-risk modelling
+Extreme-tail risk,Filtered Historical Simulation,Best aggregate conditional VaR coverage

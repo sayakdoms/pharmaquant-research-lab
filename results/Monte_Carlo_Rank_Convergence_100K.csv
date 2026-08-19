@@ -1,0 +1,31 @@
+Simulations,Company,ProbabilityRank1
+1000,Sun Pharma,0.844
+1000,Lupin,0.153
+1000,Cipla,0.0
+1000,Dr Reddy's,0.002
+1000,Glenmark,0.001
+5000,Sun Pharma,0.833
+5000,Lupin,0.1644
+5000,Cipla,0.0002
+5000,Dr Reddy's,0.001
+5000,Glenmark,0.0014
+10000,Sun Pharma,0.8339
+10000,Lupin,0.1641
+10000,Cipla,0.0001
+10000,Dr Reddy's,0.0011
+10000,Glenmark,0.0008
+20000,Sun Pharma,0.8331
+20000,Lupin,0.1651
+20000,Cipla,0.0001
+20000,Dr Reddy's,0.00115
+20000,Glenmark,0.00055
+50000,Sun Pharma,0.83268
+50000,Lupin,0.16536
+50000,Cipla,0.0001
+50000,Dr Reddy's,0.00146
+50000,Glenmark,0.0004
+100000,Sun Pharma,0.83265
+100000,Lupin,0.16542
+100000,Cipla,0.0001
+100000,Dr Reddy's,0.00138
+100000,Glenmark,0.00045

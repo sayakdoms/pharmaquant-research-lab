@@ -1,0 +1,5 @@
+Model,CoveragePasses,PossibleCoverageTests,CoverageRate,MeanBreachError
+EWMA Gaussian,8,14,57.1428571428571,0.693452380952381
+Gaussian GARCH,7,14,50,0.76190476190476
+Student-t GARCH,7,14,50,0.574404761904762
+Filtered Historical Simulation,13,14,92.8571428571429,0.443452380952381

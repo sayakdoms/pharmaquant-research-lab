@@ -1,0 +1,452 @@
+Dataset,Company,FieldMnemonic,Metric,PreviousFiscalYear,CurrentFiscalYear,PreviousValue,CurrentValue,MagnitudeRatio,SignFlip,ExtremeMagnitudeJump,FlagType
+fundamentals,Cipla,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2020.0,2021.0,2.0762,53.6291,25.8304113283884,False,True,MAGNITUDE_JUMP
+fundamentals,Cipla,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2025.0,2026.0,20.2799,-22.3662,1.1028752607261376,True,False,SIGN_FLIP
+fundamentals,Dr Reddy's,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2020.0,2021.0,63.0918,-23.3038,0.3693633721022383,True,False,SIGN_FLIP
+fundamentals,Dr Reddy's,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2021.0,2022.0,-23.3038,18.4608,0.7921798161673204,True,False,SIGN_FLIP
+fundamentals,Dr Reddy's,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2025.0,2026.0,2.4909,-25.7814,10.350234854871735,True,True,SIGN_FLIP_AND_JUMP
+fundamentals,Dr Reddy's,ENTERPRISE_VALUE,Enterprise Value,2025.0,2026.0,183509.46,1053959.6865,5.74335342984498,False,True,MAGNITUDE_JUMP
+fundamentals,Dr Reddy's,HISTORICAL_MARKET_CAP,Market Capitalization,2025.0,2026.0,190873.46,1044945.6865,5.474546783507775,False,True,MAGNITUDE_JUMP
+fundamentals,Dr Reddy's,PFD_EQTY_MINORTY_INTEREST,+ Preferred & Other,2024.0,2025.0,0.0,3778.0,inf,False,True,MAGNITUDE_JUMP
+fundamentals,Glenmark,CF_CASH_FROM_OPER,Cash from Operations,2023.0,2024.0,2304.17,-8694.89,3.7735453547264304,True,False,SIGN_FLIP
+fundamentals,Glenmark,CF_CASH_FROM_OPER,Cash from Operations,2025.0,2026.0,-10984.28,32754.2,2.9819159744653265,True,False,SIGN_FLIP
+fundamentals,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2020.0,2021.0,1646.13,-308.47,0.18739103230000062,True,False,SIGN_FLIP
+fundamentals,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2022.0,2023.0,-232.58,-3773.46,16.224352910826383,False,True,MAGNITUDE_JUMP
+fundamentals,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2025.0,2026.0,-18479.97,19177.13,1.0377251694672665,True,False,SIGN_FLIP
+fundamentals,Glenmark,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2020.0,2021.0,-15.9798,24.8848,1.5572660483860874,True,False,SIGN_FLIP
+fundamentals,Glenmark,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2022.0,2023.0,15.2866,-67.9341,4.444029411379901,True,False,SIGN_FLIP
+fundamentals,Glenmark,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2023.0,2026.0,-67.9341,73.528,1.0823430353828196,True,False,SIGN_FLIP
+fundamentals,Glenmark,EARN_FOR_COMMON,Margin %,2023.0,2024.0,3.13478607039331,-10.9571330938813,3.4953367942286886,True,False,SIGN_FLIP
+fundamentals,Glenmark,EARN_FOR_COMMON,Margin %,2024.0,2025.0,-10.9571330938813,5.98052645719907,0.5458112451457512,True,False,SIGN_FLIP
+fundamentals,Glenmark,EARN_FOR_COMMON,"Net Income, Adj",2023.0,2024.0,3583.668,-12749.124,3.5575628099477963,True,False,SIGN_FLIP
+fundamentals,Glenmark,EARN_FOR_COMMON,"Net Income, Adj",2024.0,2025.0,-12749.124,7861.902,0.6166621330218452,True,False,SIGN_FLIP
+fundamentals,Glenmark,IS_DIL_EPS_CONT_OPS,"EPS, Adj",2023.0,2024.0,12.7095,-45.1834,3.5550887131673155,True,False,SIGN_FLIP
+fundamentals,Glenmark,IS_DIL_EPS_CONT_OPS,"EPS, Adj",2024.0,2025.0,-45.1834,27.8605,0.6166091971830362,True,False,SIGN_FLIP
+fundamentals,Glenmark,PFD_EQTY_MINORTY_INTEREST,+ Preferred & Other,2021.0,2022.0,-3.54,3514.73,992.861581920904,True,True,SIGN_FLIP_AND_JUMP
+fundamentals,Glenmark,PFD_EQTY_MINORTY_INTEREST,+ Preferred & Other,2023.0,2024.0,3653.36,-3.8,0.001040138393150415,True,False,SIGN_FLIP
+fundamentals,Glenmark,SALES_GROWTH,"Growth %, YoY",2022.0,2023.0,12.6612,-6.097,0.48154993207594865,True,False,SIGN_FLIP
+fundamentals,Glenmark,SALES_GROWTH,"Growth %, YoY",2023.0,2024.0,-6.097,1.7803,0.2919960636378547,True,False,SIGN_FLIP
+fundamentals,Glenmark,SALES_GROWTH,"Growth %, YoY",2024.0,2025.0,1.7803,12.9808,7.2913553895410885,False,True,MAGNITUDE_JUMP
+fundamentals,Lupin,CF_CASH_FROM_OPER,Cash from Operations,2022.0,2023.0,2761.3,17029.9,6.167348712562923,False,True,MAGNITUDE_JUMP
+fundamentals,Lupin,CF_FREE_CASH_FLOW,Free Cash Flow,2021.0,2022.0,10520.1,-6289.5,0.5978555336926454,True,False,SIGN_FLIP
+fundamentals,Lupin,CF_FREE_CASH_FLOW,Free Cash Flow,2022.0,2023.0,-6289.5,2033.7,0.3233484378726449,True,False,SIGN_FLIP
+fundamentals,Lupin,CF_FREE_CASH_FLOW,Free Cash Flow,2023.0,2024.0,2033.7,24827.9,12.208241136844176,False,True,MAGNITUDE_JUMP
+fundamentals,Lupin,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2022.0,2023.0,-70.4656,25.1429,0.35681098294770786,True,False,SIGN_FLIP
+fundamentals,Lupin,DILUTED_EPS_AFT_XO_ITEMS_GROWTH,"Growth %, YoY",2023.0,2024.0,25.1429,333.4768,13.263259210353619,False,True,MAGNITUDE_JUMP
+fundamentals,Lupin,EARN_FOR_COMMON,Margin %,2020.0,2021.0,-3.13041841667327,7.89663555747006,2.5225495465433347,True,False,SIGN_FLIP
+fundamentals,Lupin,EARN_FOR_COMMON,"Net Income, Adj",2020.0,2021.0,-4740.33,11787.3,2.4865990342444513,True,False,SIGN_FLIP
+fundamentals,Lupin,IS_DIL_EPS_CONT_OPS,"EPS, Adj",2020.0,2021.0,-10.4771,25.8897,2.4710750112149356,True,False,SIGN_FLIP
+fundamentals,Lupin,SALES_GROWTH,"Growth %, YoY",2020.0,2021.0,5.7602,-1.4252,0.247421964515121,True,False,SIGN_FLIP
+fundamentals,Lupin,SALES_GROWTH,"Growth %, YoY",2021.0,2022.0,-1.4252,8.4799,5.949971933763683,True,True,SIGN_FLIP_AND_JUMP
+fundamentals,Lupin,SALES_GROWTH,"Growth %, YoY",2023.0,2024.0,0.4767,20.8135,43.66163205370254,False,True,MAGNITUDE_JUMP
+fundamentals,Sun Pharma,SALES_GROWTH,"Growth %, YoY",2021.0,2022.0,2.5182,15.9546,6.335715987610197,False,True,MAGNITUDE_JUMP
+fundamentals,Sun Pharma,SHORT_AND_LONG_TERM_DEBT,+ Total Debt,2022.0,2023.0,12903.0,68858.7,5.336642641246222,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2022.0,2023.0,0.0,1450.4,inf,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2023.0,2024.0,1450.4,-211.8,0.14602868174296746,True,False,SIGN_FLIP
+income_statement,Cipla,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2024.0,2025.0,-211.8,-4287.4,20.242681775259676,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2022.0,2023.0,0.0,-650.7,inf,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2023.0,2024.0,-650.7,1009.3,1.5510988166589825,True,False,SIGN_FLIP
+income_statement,Cipla,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2024.0,2025.0,1009.3,-91.3,0.09045873377588427,True,False,SIGN_FLIP
+income_statement,Cipla,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2025.0,2026.0,-91.3,524.9,5.7491785323110625,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Cipla,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2024.0,2025.0,-34.9,50.6,1.4498567335243553,True,False,SIGN_FLIP
+income_statement,Cipla,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2025.0,2026.0,50.6,-318.1,6.286561264822135,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Cipla,IS_GAIN_LOSS_ON_INVESTMENTS,+ Sale of Investments,2021.0,2026.0,-490.1,-3448.1,7.035502958579881,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_IMPAIRMENT_ASSETS,+ Asset Write-Down,2023.0,2024.0,88.1,536.8,6.093076049943246,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_INT_INC,- Interest Income,2022.0,2023.0,0.0,1622.4,inf,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2022.0,2023.0,0.0,1561.755,inf,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2023.0,2024.0,1561.755,-154.3598,0.09883739767120964,True,False,SIGN_FLIP
+income_statement,Cipla,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2024.0,2025.0,-154.3598,-3325.7362,21.54535183383238,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_NET_INTEREST_EXPENSE,"+ Interest Expense, Net",2022.0,2023.0,0.0,-587.1,inf,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2020.0,2021.0,-434.1,249.1,0.5738309145358212,True,False,SIGN_FLIP
+income_statement,Cipla,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2022.0,2023.0,75.6,-1756.1,23.228835978835978,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Cipla,IS_OTHER_INVESTMENT_INCOME_LOSS,+ Other Investment (Inc) Loss,2020.0,2021.0,-0.6,-216.4,360.6666666666667,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2021.0,2022.0,-299.5,75.6,0.2524207011686143,True,False,SIGN_FLIP
+income_statement,Cipla,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2022.0,2023.0,75.6,-518.3,6.855820105820106,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Cipla,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2023.0,2024.0,-518.3,-2795.4,5.3934015049199315,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2025.0,2026.0,-280.7,-1950.1,6.94727467046669,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_PROVISION_DOUBTFUL_ACCOUNTS,+ Prov For Doubtful Accts,2021.0,2023.0,420.0,-366.8,0.8733333333333334,True,False,SIGN_FLIP
+income_statement,Cipla,IS_PROVISION_DOUBTFUL_ACCOUNTS,+ Prov For Doubtful Accts,2023.0,2024.0,-366.8,235.1,0.6409487459105779,True,False,SIGN_FLIP
+income_statement,Cipla,IS_SALE_OF_BUSINESS,+ Gain/Loss on Sale/Acquisition of Business,2021.0,2023.0,37.8,389.9,10.314814814814815,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_SALE_OF_BUSINESS,+ Gain/Loss on Sale/Acquisition of Business,2024.0,2025.0,25.0,442.3,17.692,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_SH_PRO_EQY_MT_INV_NET_OF_TAX,- (Income) Loss from Affiliates,2024.0,2025.0,15.9,218.5,13.742138364779874,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2020.0,2021.0,251.8,-120.8,0.4797458300238284,True,False,SIGN_FLIP
+income_statement,Cipla,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2021.0,2023.0,-120.8,-1688.4,13.97682119205298,False,True,MAGNITUDE_JUMP
+income_statement,Cipla,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2021.0,2022.0,-163.6,299.0,1.8276283618581908,True,False,SIGN_FLIP
+income_statement,Cipla,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2024.0,2025.0,321.7,-33.2,0.10320174075225366,True,False,SIGN_FLIP
+income_statement,Cipla,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2025.0,2026.0,-33.2,-174.9,5.268072289156626,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,EQY_DPS,Dividends per Share,2024.0,2025.0,8.0,40.0,5.0,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2023.0,2024.0,1022.0,-4046.0,3.958904109589041,True,False,SIGN_FLIP
+income_statement,Dr Reddy's,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2023.0,2024.0,2442.0,-3272.0,1.3398853398853399,True,False,SIGN_FLIP
+income_statement,Dr Reddy's,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2025.0,2026.0,0.0,-1765.0,inf,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2021.0,2022.0,42.0,-1119.0,26.642857142857142,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Dr Reddy's,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2022.0,2023.0,-1119.0,1199.0,1.0714924039320821,True,False,SIGN_FLIP
+income_statement,Dr Reddy's,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2023.0,2024.0,1199.0,-900.0,0.7506255212677231,True,False,SIGN_FLIP
+income_statement,Dr Reddy's,IS_IMPAIRMENT_ASSETS,+ Asset Write-Down,2024.0,2025.0,3.0,1693.0,564.3333333333334,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,IS_INC_TAX_EXP,- Income Tax Expense (Benefit),2020.0,2021.0,-1466.0,9175.0,6.258526603001364,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Dr Reddy's,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2023.0,2024.0,664.9132,-3027.6218,4.55340907655315,True,False,SIGN_FLIP
+income_statement,Dr Reddy's,IS_OTHER_OPERATING_EXPENSES,+ Other Operating Expense,2024.0,2025.0,-150.0,718.0,4.786666666666667,True,False,SIGN_FLIP
+income_statement,Dr Reddy's,IS_OTHER_OPERATING_EXPENSES,+ Other Operating Expense,2025.0,2026.0,718.0,210351.0,292.96796657381617,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,IS_OTHER_OPER_INC,+ Other Operating Income,2025.0,2026.0,0.0,1069.0,inf,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2024.0,2025.0,0.0,701.0,inf,False,True,MAGNITUDE_JUMP
+income_statement,Dr Reddy's,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2025.0,2026.0,701.0,-384.0,0.5477888730385164,True,False,SIGN_FLIP
+income_statement,Glenmark,EARN_FOR_COMMON,"Net Income Avail to Common, Adj",2023.0,2024.0,3583.668,-12749.124,3.5575628099477963,True,False,SIGN_FLIP
+income_statement,Glenmark,EARN_FOR_COMMON,"Net Income Avail to Common, Adj",2024.0,2025.0,-12749.124,7861.902,0.6166621330218452,True,False,SIGN_FLIP
+income_statement,Glenmark,EARN_FOR_COMMON,"Net Income Avail to Common, GAAP",2023.0,2024.0,2972.45,-15016.68,5.051953775505055,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Glenmark,EARN_FOR_COMMON,"Net Income Avail to Common, GAAP",2024.0,2025.0,-15016.68,10470.97,0.6972892809862099,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2021.0,2022.0,0.0,2523.96,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2024.0,2025.0,8915.48,-3727.24,0.4180638619569558,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2025.0,2026.0,-3727.24,42.65,0.011442783400049367,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_BASIC_EPS_CONT_OPS,"Basic EPS from Cont Ops, Adjusted",2023.0,2024.0,12.7095,-45.1812,3.55491561430426,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_BASIC_EPS_CONT_OPS,"Basic EPS from Cont Ops, Adjusted",2024.0,2025.0,-45.1812,27.8605,0.616639221623153,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2023.0,2024.0,-868.87,7517.93,8.652537203494195,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Glenmark,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2024.0,2025.0,7517.93,-302.74,0.04026906342570362,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DILUTED_EPS,"Diluted EPS, GAAP",2023.0,2024.0,10.53,-53.22,5.054131054131054,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Glenmark,IS_DILUTED_EPS,"Diluted EPS, GAAP",2024.0,2025.0,-53.22,37.11,0.6972942502818489,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DIL_EPS_BEF_XO,"Diluted EPS from Cont Ops, GAAP",2022.0,2023.0,33.37,-6.01,0.18010188792328438,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DIL_EPS_BEF_XO,"Diluted EPS from Cont Ops, GAAP",2023.0,2024.0,-6.01,-67.3,11.198003327787022,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_DIL_EPS_BEF_XO,"Diluted EPS from Cont Ops, GAAP",2024.0,2025.0,-67.3,37.11,0.5514115898959882,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DIL_EPS_CONT_OPS,"Diluted EPS from Cont Ops, Adjusted",2023.0,2024.0,12.7095,-45.1834,3.5550887131673155,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DIL_EPS_CONT_OPS,"Diluted EPS from Cont Ops, Adjusted",2024.0,2025.0,-45.1834,27.8605,0.6166091971830362,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_DISCONTINUED_OPERATIONS,+ Discontinued Operations,2022.0,2023.0,0.0,-4669.61,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_EARN_BEF_XO_ITEMS_PER_SH,"Basic EPS from Cont Ops, GAAP",2022.0,2023.0,33.37,-6.01,0.18010188792328438,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_EARN_BEF_XO_ITEMS_PER_SH,"Basic EPS from Cont Ops, GAAP",2023.0,2024.0,-6.01,-67.3,11.198003327787022,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_EARN_BEF_XO_ITEMS_PER_SH,"Basic EPS from Cont Ops, GAAP",2024.0,2025.0,-67.3,37.11,0.5514115898959882,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_EPS,"Basic EPS, GAAP",2023.0,2024.0,10.53,-53.22,5.054131054131054,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Glenmark,IS_EPS,"Basic EPS, GAAP",2024.0,2025.0,-53.22,37.11,0.6972942502818489,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2021.0,2022.0,0.0,-880.54,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2024.0,2025.0,0.0,282.27,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2025.0,2026.0,282.27,-3591.65,12.724164806745316,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Glenmark,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2020.0,2022.0,11.73,64.64,5.510656436487638,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2022.0,2023.0,64.64,-114.5,1.77134900990099,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2024.0,2025.0,-23.56,25.42,1.0789473684210527,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_INC_BEF_XO_ITEM,Income (Loss) from Cont Ops,2022.0,2023.0,9936.49,-895.61,0.09013343746131683,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_INC_BEF_XO_ITEM,Income (Loss) from Cont Ops,2023.0,2024.0,-895.61,-18308.5,20.442491709561082,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_INC_BEF_XO_ITEM,Income (Loss) from Cont Ops,2024.0,2025.0,-18308.5,10471.42,0.5719430865445012,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_INC_TAX_EXP,- Income Tax Expense (Benefit),2023.0,2024.0,3294.03,18673.45,5.6688767254700165,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_INT_INC,- Interest Income,2021.0,2022.0,0.0,94.35,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_INT_INC,- Interest Income,2024.0,2025.0,61.76,439.35,7.113827720207254,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2021.0,2022.0,0.0,1766.772,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2024.0,2025.0,6240.836,-2609.068,0.4180638619569558,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2025.0,2026.0,-2609.068,29.855,0.011442783400049365,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2023.0,2024.0,658.6,-3224.95,4.896674764652293,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2024.0,2025.0,-3224.95,8672.08,2.6890587450968235,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2021.0,2022.0,-947.61,1920.59,2.0267726174270004,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2022.0,2023.0,1920.59,-2758.24,1.4361420188587881,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2024.0,2025.0,-8322.86,6758.57,0.812048983162038,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_OTHER_ONE_TIME_ITEMS,+ Other Abnormal Items,2024.0,2025.0,9009.55,-3728.19,0.41380424105532465,True,False,SIGN_FLIP
+income_statement,Glenmark,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2022.0,2026.0,0.19,42.65,224.4736842105263,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,NET_INCOME,"Net Income, GAAP",2023.0,2024.0,2972.45,-15016.68,5.051953775505055,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Glenmark,NET_INCOME,"Net Income, GAAP",2024.0,2025.0,-15016.68,10470.97,0.6972892809862099,True,False,SIGN_FLIP
+income_statement,Glenmark,NI_INCLUDING_MINORITY_INT_RATIO,Income (Loss) Incl. MI,2023.0,2024.0,3774.0,-14335.22,3.798415474297827,True,False,SIGN_FLIP
+income_statement,Glenmark,NI_INCLUDING_MINORITY_INT_RATIO,Income (Loss) Incl. MI,2024.0,2025.0,-14335.22,10471.42,0.7304680360678106,True,False,SIGN_FLIP
+income_statement,Glenmark,PRETAX_INC,"Pretax Income (Loss), GAAP",2024.0,2025.0,364.95,13992.09,38.33974517057131,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,PROF_MARGIN,Profit Margin,2023.0,2024.0,3.1348,-10.9571,3.4953107056271535,True,False,SIGN_FLIP
+income_statement,Glenmark,PROF_MARGIN,Profit Margin,2024.0,2025.0,-10.9571,5.9805,0.5458104790501136,True,False,SIGN_FLIP
+income_statement,Glenmark,XO_GL_NET_OF_TAX,- Net Extraordinary Losses (Gains),2022.0,2023.0,0.0,-4669.61,inf,False,True,MAGNITUDE_JUMP
+income_statement,Glenmark,XO_GL_NET_OF_TAX,Net Extraordinary Losses (Gains),2022.0,2023.0,0.0,-4669.61,inf,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,EARN_FOR_COMMON,"Net Income Avail to Common, Adj",2020.0,2021.0,-4740.33,11787.3,2.4865990342444513,True,False,SIGN_FLIP
+income_statement,Lupin,EARN_FOR_COMMON,"Net Income Avail to Common, GAAP",2020.0,2021.0,-2693.9,12165.3,4.515869185938602,True,False,SIGN_FLIP
+income_statement,Lupin,EARN_FOR_COMMON,"Net Income Avail to Common, GAAP",2021.0,2022.0,12165.3,-15280.4,1.2560643798344473,True,False,SIGN_FLIP
+income_statement,Lupin,EARN_FOR_COMMON,"Net Income Avail to Common, GAAP",2022.0,2023.0,-15280.4,4300.8,0.2814586005601948,True,False,SIGN_FLIP
+income_statement,Lupin,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2021.0,2022.0,-540.0,26856.8,49.73481481481481,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Lupin,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2023.0,2024.0,103.7,-256.6,2.474445515911283,True,False,SIGN_FLIP
+income_statement,Lupin,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2025.0,2026.0,-442.4,-5986.3,13.531419529837253,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_BASIC_EPS_CONT_OPS,"Basic EPS from Cont Ops, Adjusted",2020.0,2021.0,-10.4771,26.0044,2.4820226971203865,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2021.0,2022.0,100.5,-240.0,2.388059701492537,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2022.0,2023.0,-240.0,223.8,0.9325,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2023.0,2024.0,223.8,-1471.5,6.575067024128686,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Lupin,IS_DILUTED_EPS,"Diluted EPS, GAAP",2020.0,2021.0,-5.95,26.72,4.490756302521008,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DILUTED_EPS,"Diluted EPS, GAAP",2021.0,2022.0,26.72,-33.65,1.2593562874251496,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DILUTED_EPS,"Diluted EPS, GAAP",2022.0,2023.0,-33.65,9.41,0.2796433878157504,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DIL_EPS_BEF_XO,"Diluted EPS from Cont Ops, GAAP",2020.0,2021.0,-8.83,26.72,3.0260475651189127,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DIL_EPS_BEF_XO,"Diluted EPS from Cont Ops, GAAP",2021.0,2022.0,26.72,-33.65,1.2593562874251496,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DIL_EPS_BEF_XO,"Diluted EPS from Cont Ops, GAAP",2022.0,2023.0,-33.65,9.41,0.2796433878157504,True,False,SIGN_FLIP
+income_statement,Lupin,IS_DIL_EPS_CONT_OPS,"Diluted EPS from Cont Ops, Adjusted",2020.0,2021.0,-10.4771,25.8897,2.4710750112149356,True,False,SIGN_FLIP
+income_statement,Lupin,IS_EARN_BEF_XO_ITEMS_PER_SH,"Basic EPS from Cont Ops, GAAP",2020.0,2021.0,-8.83,26.84,3.039637599093998,True,False,SIGN_FLIP
+income_statement,Lupin,IS_EARN_BEF_XO_ITEMS_PER_SH,"Basic EPS from Cont Ops, GAAP",2021.0,2022.0,26.84,-33.65,1.2537257824143069,True,False,SIGN_FLIP
+income_statement,Lupin,IS_EARN_BEF_XO_ITEMS_PER_SH,"Basic EPS from Cont Ops, GAAP",2022.0,2023.0,-33.65,9.46,0.28112927191679055,True,False,SIGN_FLIP
+income_statement,Lupin,IS_EPS,"Basic EPS, GAAP",2020.0,2021.0,-5.95,26.84,4.510924369747899,True,False,SIGN_FLIP
+income_statement,Lupin,IS_EPS,"Basic EPS, GAAP",2021.0,2022.0,26.84,-33.65,1.2537257824143069,True,False,SIGN_FLIP
+income_statement,Lupin,IS_EPS,"Basic EPS, GAAP",2022.0,2023.0,-33.65,9.46,0.28112927191679055,True,False,SIGN_FLIP
+income_statement,Lupin,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2021.0,2022.0,909.3,-684.0,0.7522269877928077,True,False,SIGN_FLIP
+income_statement,Lupin,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2025.0,2026.0,-57.9,-6564.7,113.37996545768567,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2021.0,2022.0,-9.3,29.3,3.150537634408602,True,False,SIGN_FLIP
+income_statement,Lupin,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2022.0,2024.0,29.3,-11.7,0.39931740614334466,True,False,SIGN_FLIP
+income_statement,Lupin,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2025.0,2026.0,-2.8,-42.7,15.250000000000002,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_IMPAIR_OF_INTANG_ASSETS,+ Impairment of Intangibles,2020.0,2022.0,6.8,8402.1,1235.6029411764707,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_INC_BEF_XO_ITEM,Income (Loss) from Cont Ops,2020.0,2021.0,-3998.8,12279.3,3.0707462238671597,True,False,SIGN_FLIP
+income_statement,Lupin,IS_INC_BEF_XO_ITEM,Income (Loss) from Cont Ops,2021.0,2022.0,12279.3,-15093.6,1.229190589040092,True,False,SIGN_FLIP
+income_statement,Lupin,IS_INC_BEF_XO_ITEM,Income (Loss) from Cont Ops,2022.0,2023.0,-15093.6,4476.9,0.2966091588487836,True,False,SIGN_FLIP
+income_statement,Lupin,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2021.0,2022.0,-378.0,18799.76,49.73481481481481,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Lupin,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2023.0,2024.0,72.59,-179.62,2.4744455159112824,True,False,SIGN_FLIP
+income_statement,Lupin,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2025.0,2026.0,-309.68,-4190.41,13.531419529837251,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_NET_INTEREST_EXPENSE,"+ Interest Expense, Net",2022.0,2023.0,195.3,2151.3,11.01536098310292,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2021.0,2022.0,570.2,-318.4,0.5584005612065941,True,False,SIGN_FLIP
+income_statement,Lupin,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2022.0,2023.0,-318.4,1368.7,4.298680904522613,True,False,SIGN_FLIP
+income_statement,Lupin,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2025.0,2026.0,932.6,-885.2,0.9491743512760026,True,False,SIGN_FLIP
+income_statement,Lupin,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2020.0,2021.0,3646.9,-888.4,0.24360415695522222,True,False,SIGN_FLIP
+income_statement,Lupin,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2021.0,2022.0,-888.4,173.9,0.19574515983791085,True,False,SIGN_FLIP
+income_statement,Lupin,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2022.0,2023.0,173.9,-7.1,0.04082806210465784,True,False,SIGN_FLIP
+income_statement,Lupin,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2023.0,2024.0,-7.1,-414.4,58.36619718309859,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2025.0,2026.0,-277.0,4048.6,14.615884476534296,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Lupin,IS_PROVISION_DOUBTFUL_ACCOUNTS,+ Prov For Doubtful Accts,2021.0,2022.0,188.1,-35.8,0.19032429558745348,True,False,SIGN_FLIP
+income_statement,Lupin,IS_PROVISION_DOUBTFUL_ACCOUNTS,+ Prov For Doubtful Accts,2022.0,2023.0,-35.8,117.2,3.2737430167597767,True,False,SIGN_FLIP
+income_statement,Lupin,IS_PROVISION_DOUBTFUL_ACCOUNTS,+ Prov For Doubtful Accts,2023.0,2024.0,117.2,653.5,5.575938566552901,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_SALE_OF_BUSINESS,+ Gain/Loss on Sale/Acquisition of Business,2022.0,2026.0,18783.8,-279.4,0.014874519532788892,True,False,SIGN_FLIP
+income_statement,Lupin,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2020.0,2021.0,-4.8,-284.9,59.354166666666664,False,True,MAGNITUDE_JUMP
+income_statement,Lupin,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2023.0,2024.0,-17.7,51.6,2.915254237288136,True,False,SIGN_FLIP
+income_statement,Lupin,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2025.0,2026.0,12.5,-4694.0,375.52,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Lupin,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2020.0,2021.0,-3.9,114.0,29.23076923076923,True,True,SIGN_FLIP_AND_JUMP
+income_statement,Lupin,NET_INCOME,"Net Income, GAAP",2020.0,2021.0,-2693.9,12165.3,4.515869185938602,True,False,SIGN_FLIP
+income_statement,Lupin,NET_INCOME,"Net Income, GAAP",2021.0,2022.0,12165.3,-15280.4,1.2560643798344473,True,False,SIGN_FLIP
+income_statement,Lupin,NET_INCOME,"Net Income, GAAP",2022.0,2023.0,-15280.4,4300.8,0.2814586005601948,True,False,SIGN_FLIP
+income_statement,Lupin,NI_INCLUDING_MINORITY_INT_RATIO,Income (Loss) Incl. MI,2020.0,2021.0,-2697.8,12279.3,4.551597598042849,True,False,SIGN_FLIP
+income_statement,Lupin,NI_INCLUDING_MINORITY_INT_RATIO,Income (Loss) Incl. MI,2021.0,2022.0,12279.3,-15093.6,1.229190589040092,True,False,SIGN_FLIP
+income_statement,Lupin,NI_INCLUDING_MINORITY_INT_RATIO,Income (Loss) Incl. MI,2022.0,2023.0,-15093.6,4476.9,0.2966091588487836,True,False,SIGN_FLIP
+income_statement,Lupin,PRETAX_INC,"Pretax Income (Loss), GAAP",2021.0,2022.0,16764.5,-13722.1,0.8185212800858959,True,False,SIGN_FLIP
+income_statement,Lupin,PRETAX_INC,"Pretax Income (Loss), GAAP",2022.0,2023.0,-13722.1,7164.9,0.5221431122058576,True,False,SIGN_FLIP
+income_statement,Lupin,PROF_MARGIN,Profit Margin,2020.0,2021.0,-3.1304,7.8966,2.522553028366982,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_ABNORMAL_ITEM,- Abnormal Losses (Gains),2020.0,2021.0,1594.0,39731.0,24.92534504391468,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_CURRENT_INCOME_TAX_BENEFIT,+ Current Income Tax,2022.0,2023.0,3543.9,18692.2,5.274471627303254,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2021.0,2022.0,-4426.1,7211.1,1.629222114276677,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_DEFERRED_INCOME_TAX_BENEFIT,+ Deferred Income Tax,2022.0,2023.0,7211.1,-10216.3,1.4167464048480813,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2021.0,2022.0,-236.5,-1539.6,6.509936575052854,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2022.0,2023.0,-1539.6,1261.0,0.8190439075084438,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2023.0,2024.0,1261.0,-361.3,0.28651863600317207,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2024.0,2025.0,-361.3,-1855.3,5.135067810683642,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_FOREIGN_EXCH_LOSS,+ Foreign Exch (Gain) Loss,2025.0,2026.0,-1855.3,-12401.8,6.6845254136797285,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2020.0,2021.0,52.2,-138.8,2.6590038314176248,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2023.0,2024.0,-75.4,99.7,1.3222811671087533,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2024.0,2025.0,99.7,-53.5,0.5366098294884654,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_GAIN_LOSS_DISPOSAL_ASSETS,+ Disposal of Assets,2025.0,2026.0,-53.5,64.5,1.205607476635514,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_IMPAIRMENT_ASSETS,+ Asset Write-Down,2020.0,2021.0,1.5,155.5,103.66666666666667,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_LEGAL_LITIGATION_SETTLEMENT,+ Legal Settlement,2020.0,2021.0,2606.4,43061.4,16.521408839779006,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_NET_ABNORMAL_ITEMS,Net Abnormal Losses (Gains),2020.0,2021.0,1115.8,27811.7,24.92534504391468,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_NET_INTEREST_EXPENSE,"+ Interest Expense, Net",2021.0,2022.0,-310.6,896.9,2.8876368319381838,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_NET_INTEREST_EXPENSE,"+ Interest Expense, Net",2023.0,2024.0,430.5,-624.8,1.451335656213705,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_NONOP_INCOME_LOSS,- Non-Operating (Income) Loss,2023.0,2024.0,-1645.5,-10388.6,6.313339410513522,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2021.0,2022.0,-560.3,-4888.2,8.724254863466001,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2023.0,2024.0,-72.1,-4888.4,67.80027739251041,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_OTHER_NON_OPERATING_INC_LOSS,+ Other Non-Op (Income) Loss,2025.0,2026.0,-4783.5,1527.4,0.3193059475279607,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_OTHER_ONE_TIME_ITEMS,+ Other Abnormal Items,2025.0,2026.0,17.8,1772.8,99.59550561797752,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_RESTRUCTURING_EXPENSES,+ Restructuring,2022.0,2023.0,563.5,-563.5,1.0,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_RESTRUCTURING_EXPENSES,+ Restructuring,2024.0,2025.0,-232.1,1013.8,4.367944851357174,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2021.0,2022.0,9.7,3619.5,373.14432989690727,False,True,MAGNITUDE_JUMP
+income_statement,Sun Pharma,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2024.0,2025.0,4554.4,-2864.3,0.6289083084489725,True,False,SIGN_FLIP
+income_statement,Sun Pharma,IS_UNREALIZED_INVESTMENTS,+ Unrealized Investments,2025.0,2026.0,-2864.3,125.0,0.04364068009635862,True,False,SIGN_FLIP
+income_statement,Sun Pharma,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2020.0,2021.0,4070.3,-6314.7,1.5514089870525514,True,False,SIGN_FLIP
+income_statement,Sun Pharma,MIN_NONCONTROL_INTEREST_CREDITS,- Minority Interest,2021.0,2022.0,-6314.7,1165.5,0.18456933821084137,True,False,SIGN_FLIP
+balance_sheet,Cipla,BS_ASSETS_HELD_FOR_SALE_ST,+ Assets Held-for-Sale,2018.0,2019.0,0.0,20.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_ASSETS_HELD_FOR_SALE_ST,+ Assets Held-for-Sale,2020.0,2021.0,23.4,284.8,12.170940170940172,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_ASSETS_HELD_FOR_SALE_ST,+ Assets Held-for-Sale,2022.0,2023.0,167.1,4698.9,28.12028725314183,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_DERIV_HEDGING_ASST_ST,+ Derivative & Hedging Assets,2018.0,2019.0,0.0,772.2,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_DERIV_HEDGING_LIAB_LT,+ Derivatives & Hedging,2021.0,2023.0,0.0,392.4,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2019.0,2020.0,0.0,726.6,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2024.0,2025.0,0.0,291.3,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2025.0,2026.0,291.3,3292.2,11.301750772399586,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_INVEST_IN_ASSOC_CO,+ Investments in Affiliates,2018.0,2019.0,96.2,2344.9,24.375259875259875,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_OPTIONS_GRANTED,Options Granted During Period,2017.0,2018.0,0.0,0.4799,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_OPTIONS_OUTSTANDING,Options Outstanding at Period End,2017.0,2018.0,0.0,1.4297,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_PENSION_RSRV,Pension Obligations,2020.0,2021.0,0.0,1161.7,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_PREPAID_EXPENSE_LT,+ Prepaid Expense,2019.0,2020.0,21.3,129.1,6.061032863849765,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_PREPAID_EXPENSE_LT,+ Prepaid Expense,2024.0,2025.0,292.8,2504.3,8.552937158469947,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,BS_TAXES_PAYABLE,+ Accrued Taxes,2018.0,2019.0,30.8,587.4,19.07142857142857,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2024.0,2025.0,0.0,119.8,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2025.0,2026.0,119.8,1174.7,9.805509181969951,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,LT_CAPITALIZED_LEASE_LIABILITIES,+ LT Lease Liabilities,2019.0,2020.0,0.0,1830.8,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,LT_DEFERRED_REVENUE,+ Deferred Revenue,2018.0,2019.0,0.0,616.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,NET_DEBT,Net Debt,2020.0,2021.0,11094.1,-16616.9,1.497814153468961,True,False,SIGN_FLIP
+balance_sheet,Cipla,NET_DEBT_TO_SHRHLDR_EQTY,Net Debt to Equity,2020.0,2021.0,6.9091,-8.9407,1.2940469815171296,True,False,SIGN_FLIP
+balance_sheet,Cipla,OTHER_EQUITY_RATIO,+ Other Equity,2021.0,2022.0,30149.5,206803.3,6.8592613476177045,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,ST_CAPITALIZED_LEASE_LIABILITIES,+ ST Lease Liabilities,2019.0,2020.0,0.0,896.9,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Cipla,ST_DEFERRED_REVENUE,+ Deferred Revenue,2020.0,2021.0,90.0,1246.4,13.84888888888889,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_AMT_OF_TSY_STOCK,- Treasury Stock,2018.0,2019.0,0.0,535.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_CASH_NEAR_CASH_ITEM,+ Cash & Cash Equivalents,2020.0,2021.0,2053.0,14829.0,7.223088163662933,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_CURR_PORTION_LT_DEBT,+ Current Portion of LT Debt,2018.0,2019.0,63.0,4256.0,67.55555555555556,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_DEFERRED_TAX_LIABILITIES_LT,+ Deferred Tax Liabilities,2022.0,2023.0,60.0,833.0,13.883333333333333,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_DEFERRED_TAX_LIABILITIES_LT,+ Deferred Tax Liabilities,2024.0,2025.0,909.0,14108.0,15.520352035203521,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2017.0,2018.0,10.0,85.0,8.5,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2019.0,2020.0,68.0,1602.0,23.558823529411764,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2025.0,2026.0,1286.0,6898.0,5.363919129082426,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_LONG_TERM_INVESTMENTS,+ LT Investments,2020.0,2021.0,328.0,4958.0,15.115853658536585,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_LONG_TERM_INVESTMENTS,+ LT Investments,2024.0,2025.0,1059.0,10391.0,9.81208687440982,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_LT_INVEST,+ LT Investments & Receivables,2024.0,2025.0,1059.0,10391.0,9.81208687440982,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_LT_RECEIVABLES,+ LT Receivables,2019.0,2020.0,113.0,1737.0,15.371681415929203,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_NUM_OF_TSY_SH,Number of Treasury Shares,2018.0,2019.0,0.0,1.0899,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,BS_PENSION_RSRV,Pension Obligations,2022.0,2023.0,0.0,59.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2023.0,2024.0,0.0,3800.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,LT_CAPITALIZED_LEASE_LIABILITIES,+ LT Lease Liabilities,2019.0,2023.0,0.0,1278.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,LT_DEFERRED_REVENUE,+ Deferred Revenue,2019.0,2023.0,0.0,1555.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,MINORITY_NONCONTROLLING_INTEREST,+ Minority/Non Controlling Interest,2024.0,2025.0,0.0,3778.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,NET_DEBT,Net Debt,2019.0,2020.0,13624.0,-3638.0,0.2670287727539636,True,False,SIGN_FLIP
+balance_sheet,Dr Reddy's,NET_DEBT,Net Debt,2025.0,2026.0,-11142.0,5620.0,0.504397774187758,True,False,SIGN_FLIP
+balance_sheet,Dr Reddy's,NET_DEBT_TO_SHRHLDR_EQTY,Net Debt to Equity,2019.0,2020.0,9.7178,-2.3473,0.24154644055238841,True,False,SIGN_FLIP
+balance_sheet,Dr Reddy's,NET_DEBT_TO_SHRHLDR_EQTY,Net Debt to Equity,2025.0,2026.0,-3.3046,1.47,0.44483447315862734,True,False,SIGN_FLIP
+balance_sheet,Dr Reddy's,PENSION_LIABILITIES,+ Pension Liabilities,2019.0,2023.0,0.0,59.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,ST_CAPITALIZED_LEASE_LIABILITIES,+ ST Lease Liabilities,2019.0,2026.0,0.0,2203.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Dr Reddy's,ST_DEFERRED_REVENUE,+ Deferred Revenue,2019.0,2023.0,0.0,812.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_CURR_PORTION_LT_DEBT,+ Current Portion of LT Debt,2017.0,2018.0,1.3,2025.63,1558.176923076923,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_DEFERRED_TAX_LIABILITIES_LT,+ Deferred Tax Liabilities,2017.0,2019.0,0.0,68.56,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_DEFERRED_TAX_LIABILITIES_LT,+ Deferred Tax Liabilities,2024.0,2025.0,2.8,585.88,209.24285714285716,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_LONG_TERM_INVESTMENTS,+ LT Investments,2023.0,2024.0,445.73,7896.64,17.71619590334956,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_LT_INVEST,+ LT Investments & Receivables,2023.0,2024.0,445.73,7896.64,17.71619590334956,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_OPTIONS_GRANTED,Options Granted During Period,2025.0,2026.0,0.0,0.1193,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_PERCENT_OF_FOREIGN_OWNERSHIP,Percent Of Foreign Ownership,2023.0,2024.0,1.1,22.27,20.245454545454542,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_PREPAID_EXPENSE_LT,+ Prepaid Expense,2022.0,2023.0,6.55,271.37,41.43053435114504,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,BS_TAXES_RECEIVABLE_SHORT_TERM,+ Taxes Receivable,2017.0,2022.0,0.0,4800.18,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,LT_CAPITALIZED_LEASE_LIABILITIES,+ LT Lease Liabilities,2019.0,2020.0,0.0,2313.43,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,MINORITY_NONCONTROLLING_INTEREST,+ Minority/Non Controlling Interest,2021.0,2022.0,-3.54,3514.73,992.861581920904,True,True,SIGN_FLIP_AND_JUMP
+balance_sheet,Glenmark,MINORITY_NONCONTROLLING_INTEREST,+ Minority/Non Controlling Interest,2023.0,2024.0,3653.36,-3.8,0.001040138393150415,True,False,SIGN_FLIP
+balance_sheet,Glenmark,NET_DEBT,Net Debt,2023.0,2024.0,34475.82,-4285.26,0.12429755115324306,True,False,SIGN_FLIP
+balance_sheet,Glenmark,NET_DEBT,Net Debt,2025.0,2026.0,-440.81,-5827.3,13.219527687665888,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,NET_DEBT_TO_SHRHLDR_EQTY,Net Debt to Equity,2023.0,2024.0,35.039,-5.4606,0.1558434886840378,True,False,SIGN_FLIP
+balance_sheet,Glenmark,NET_DEBT_TO_SHRHLDR_EQTY,Net Debt to Equity,2025.0,2026.0,-0.4981,-5.5436,11.129492069865488,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,OTHER_NONCURRENT_LIABS_DETAILED,+ Misc LT Liabilities,2018.0,2019.0,26.0,891.36,34.283076923076926,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,OTHER_NONCURRENT_LIABS_DETAILED,+ Misc LT Liabilities,2022.0,2023.0,1525.04,9564.01,6.271317473640036,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,OTHER_NONCUR_LIABS_SUB_DETAILED,+ Other LT Liabilities,2018.0,2019.0,26.0,959.92,36.92,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,OTHER_NONCUR_LIABS_SUB_DETAILED,+ Other LT Liabilities,2022.0,2023.0,1839.99,9569.15,5.200653264419915,False,True,MAGNITUDE_JUMP
+balance_sheet,Glenmark,ST_CAPITALIZED_LEASE_LIABILITIES,+ ST Lease Liabilities,2019.0,2020.0,0.0,859.97,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_ACCRUED_LIABILITIES,+ Accrued Liabilities,2018.0,2019.0,0.0,22.8,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_ASSETS_HELD_FOR_SALE_ST,+ Assets Held-for-Sale,2017.0,2018.0,0.0,86.0,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_CURR_PORTION_LT_DEBT,+ Current Portion of LT Debt,2017.0,2018.0,139.8,2665.4,19.065808297567955,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_CURR_PORTION_LT_DEBT,+ Current Portion of LT Debt,2019.0,2020.0,2741.4,20192.9,7.365907930254615,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DEFERRED_COMP_LT_LIABS,+ Deferred Compensation,2021.0,2022.0,0.0,231.2,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DERIV_HEDGING_ASST_LT,+ Derivative & Hedging Assets,2017.0,2018.0,0.0,0.4,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DERIV_HEDGING_ASST_LT,+ Derivative & Hedging Assets,2018.0,2022.0,0.4,19.5,48.75,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DERIV_HEDGING_LIAB_LT,+ Derivatives & Hedging,2019.0,2020.0,0.0,301.3,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2018.0,2019.0,0.0,25.3,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2019.0,2020.0,25.3,159.3,6.296442687747036,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2021.0,2022.0,2.4,281.8,117.41666666666667,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_INVEST_IN_ASSOC_CO,+ Investments in Affiliates,2025.0,2026.0,0.0,289.8,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_LONG_TERM_INVESTMENTS,+ LT Investments,2020.0,2021.0,57.7,462.5,8.015597920277296,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_LT_BORROW,+ LT Debt,2024.0,2025.0,1552.8,20305.0,13.076378155589902,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_LT_INVEST,+ LT Investments & Receivables,2020.0,2021.0,57.7,462.5,8.015597920277296,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_MKT_SEC_OTHER_ST_INVEST,+ ST Investments,2018.0,2019.0,2348.6,21098.6,8.983479519713871,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_PENSION_RSRV,Pension Obligations,2018.0,2019.0,0.0,2155.8,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_PREPAID_EXPENSE_LT,+ Prepaid Expense,2018.0,2019.0,51.9,1305.6,25.156069364161848,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,BS_TAXES_PAYABLE,+ Accrued Taxes,2019.0,2020.0,442.1,2882.1,6.519113322777652,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2021.0,2022.0,161.2,1418.6,8.800248138957816,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2024.0,2025.0,0.0,17662.3,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,LT_CAPITALIZED_LEASE_LIABILITIES,+ LT Lease Liabilities,2018.0,2019.0,0.0,0.5,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,LT_CAPITALIZED_LEASE_LIABILITIES,+ LT Lease Liabilities,2019.0,2020.0,0.5,2225.9,4451.8,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,LT_CAPITAL_LEASE_OBLIGATIONS,+ LT Finance Leases,2018.0,2019.0,0.0,0.5,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,NET_DEBT,Net Debt,2025.0,2026.0,28449.7,-11286.8,0.39672826075494644,True,False,SIGN_FLIP
+balance_sheet,Lupin,NET_DEBT_TO_SHRHLDR_EQTY,Net Debt to Equity,2025.0,2026.0,16.4503,-5.0134,0.304760399506392,True,False,SIGN_FLIP
+balance_sheet,Lupin,OTHER_NONCURRENT_ASSETS_DETAILED,+ Misc LT Assets,2024.0,2025.0,2472.7,13597.8,5.499170946738383,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,PENSION_LIABILITIES,+ Pension Liabilities,2018.0,2019.0,0.0,2155.8,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Lupin,ST_CAPITALIZED_LEASE_LIABILITIES,+ ST Lease Liabilities,2019.0,2020.0,0.8,972.1,1215.125,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_DEFERRED_TAX_LIABILITIES_LT,+ Deferred Tax Liabilities,2023.0,2024.0,316.9,1718.6,5.42316188071947,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_DERIV_HEDGING_ASST_ST,+ Derivative & Hedging Assets,2019.0,2020.0,0.0,342.4,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_DERIV_HEDGING_LIAB_LT,+ Derivatives & Hedging,2019.0,2020.0,0.0,413.2,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2019.0,2020.0,0.0,971.5,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_DERIV_HEDGING_LIAB_ST,+ Derivatives & Hedging,2025.0,2026.0,70.3,2933.0,41.721194879089616,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_INVEST_IN_ASSOC_CO,+ Investments in Affiliates,2025.0,2026.0,0.0,400.4,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_LONG_TERM_INVESTMENTS,+ LT Investments,2017.0,2018.0,4575.1,27521.1,6.0154094992459175,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_LT_INVEST,+ LT Investments & Receivables,2017.0,2018.0,4575.1,27521.1,6.0154094992459175,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_MKT_SEC_OTHER_ST_INVEST,+ ST Investments,2017.0,2018.0,2308.8,40906.2,17.71751559251559,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_PREPAID_EXPENSE_LT,+ Prepaid Expense,2023.0,2024.0,150.0,2216.0,14.773333333333333,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,BS_ST_BORROW,+ ST Debt,2022.0,2023.0,8085.9,63259.6,7.8234457512459965,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2023.0,2024.0,0.0,13.3,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,LONG_TERM_BORROWINGS_DETAILED,+ LT Borrowings,2025.0,2026.0,25.2,312.6,12.404761904761907,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,LT_DEFERRED_REVENUE,+ Deferred Revenue,2019.0,2020.0,0.0,7592.7,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,PENSION_LIABILITIES,+ Pension Liabilities,2018.0,2019.0,0.0,2358.3,inf,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,SHORT_TERM_DEBT_DETAILED,+ ST Borrowings,2022.0,2023.0,4685.2,59582.6,12.717194570135748,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,ST_CAPITALIZED_LEASE_LIABILITIES,+ ST Lease Liabilities,2017.0,2018.0,39.5,228.5,5.784810126582278,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,ST_CAPITAL_LEASE_OBLIGATIONS,+ ST Finance Leases,2017.0,2018.0,39.5,228.5,5.784810126582278,False,True,MAGNITUDE_JUMP
+balance_sheet,Sun Pharma,ST_DEFERRED_REVENUE,+ Deferred Revenue,2018.0,2019.0,48.4,2206.5,45.58884297520661,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CASH_FLOW_TO_NET_INC,Cash Flow to Net Income,2023.0,2025.0,0.7752,-1.049,1.3531991744066048,True,False,SIGN_FLIP
+cash_flow,Glenmark,CASH_FLOW_TO_NET_INC,Cash Flow to Net Income,2025.0,2026.0,-1.049,2.4051,2.2927550047664442,True,False,SIGN_FLIP
+cash_flow,Glenmark,CFF_ACTIVITIES_DETAILED,Cash from Financing Activities,2022.0,2023.0,-1690.26,3406.37,2.0152935051412206,True,False,SIGN_FLIP
+cash_flow,Glenmark,CFF_ACTIVITIES_DETAILED,Cash from Financing Activities,2023.0,2024.0,3406.37,-32849.19,9.643459166209192,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CFF_ACTIVITIES_DETAILED,Cash from Financing Activities,2024.0,2025.0,-32849.19,11000.02,0.3348642691037435,True,False,SIGN_FLIP
+cash_flow,Glenmark,CFF_ACTIVITIES_DETAILED,Cash from Financing Activities,2025.0,2026.0,11000.02,-24976.13,2.2705531444488285,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_ACCT_RCV_UNBILLED_REV,+ (Inc) Dec in Accts Receiv,2019.0,2020.0,444.31,-2926.79,6.587270149220139,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_ACCT_RCV_UNBILLED_REV,+ (Inc) Dec in Accts Receiv,2023.0,2024.0,-8487.44,9695.09,1.1422867201417624,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_ACCT_RCV_UNBILLED_REV,+ (Inc) Dec in Accts Receiv,2024.0,2025.0,9695.09,-14203.29,1.464998262006851,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CASH_FOR_DIVESTITURES,+ Cash from Divestitures,2021.0,2022.0,0.0,4304.23,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_CASH_FOR_DIVESTITURES,+ Cash from Divestitures,2023.0,2024.0,0.0,54496.09,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_CASH_FROM_INV_ACT,Cash from Investing Activities,2023.0,2024.0,-5516.09,45437.3,8.2372296318588,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_CASH_FROM_INV_ACT,Cash from Investing Activities,2024.0,2025.0,45437.3,-400.3,0.008809942492181533,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CASH_FROM_INV_ACT,Cash from Investing Activities,2025.0,2026.0,-400.3,-13247.6,33.094179365475895,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_CASH_FROM_OPER,Cash from Operating Activities,2023.0,2024.0,2304.17,-8694.89,3.7735453547264304,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CASH_FROM_OPER,Cash from Operating Activities,2025.0,2026.0,-10984.28,32754.2,2.9819159744653265,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CHANGE_IN_INVENTORIES,+ (Inc) Dec in Inventories,2018.0,2019.0,1352.97,-4287.02,3.1685994515769016,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CHANGE_IN_INVENTORIES,+ (Inc) Dec in Inventories,2019.0,2020.0,-4287.02,972.56,0.22686154951458118,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CHANGE_IN_INVENTORIES,+ (Inc) Dec in Inventories,2020.0,2021.0,972.56,-1338.08,1.375832853500041,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_CHNG_NON_CASH_WORK_CAP,+ Chg in Non-Cash Work Cap,2020.0,2021.0,1270.64,-3858.38,3.036564251086067,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_DISPOSAL_OF_FIXED_PROD_ASSETS,+ Disp of Fixed Prod Assets,2021.0,2022.0,0.0,15.8,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_DISPOSAL_OF_FIXED_PROD_ASSETS,+ Disp of Fixed Prod Assets,2022.0,2023.0,15.8,572.29,36.220886075949366,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_EFFECT_FOREIGN_EXCHANGES,Effect of Foreign Exchange Rates,2018.0,2019.0,107.8,-1835.21,17.024211502782933,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_EFFECT_FOREIGN_EXCHANGES,Effect of Foreign Exchange Rates,2019.0,2020.0,-1835.21,97.64,0.053203720555140825,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_EFFECT_FOREIGN_EXCHANGES,Effect of Foreign Exchange Rates,2023.0,2024.0,130.55,-1740.78,13.334201455381079,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_EFFECT_FOREIGN_EXCHANGES,Effect of Foreign Exchange Rates,2024.0,2025.0,-1740.78,558.93,0.3210802054251542,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2018.0,2019.0,3999.96,-1793.11,0.4482819828198282,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2019.0,2020.0,-1793.11,1646.13,0.9180306841186543,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2020.0,2021.0,1646.13,-308.47,0.18739103230000062,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2022.0,2023.0,-232.58,-3773.46,16.224352910826383,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW,Free Cash Flow,2025.0,2026.0,-18479.97,19177.13,1.0377251694672665,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW_FIRM,Free Cash Flow to Firm,2019.0,2020.0,586.4216,4317.3631,7.362217046575364,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW_FIRM,Free Cash Flow to Firm,2022.0,2023.0,1822.6262,-5076.8186,2.785441469018716,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW_FIRM,Free Cash Flow to Firm,2023.0,2024.0,-5076.8186,-276525.5925,54.46828305033393,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_FREE_CASH_FLOW_FIRM,Free Cash Flow to Firm,2025.0,2026.0,-16930.334,20609.4212,1.2173074199244978,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_INCR_CAP_STOCK,+ Increase in Capital Stock,2021.0,2022.0,0.0,10118.54,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_INCR_CAP_STOCK,+ Increase in Capital Stock,2023.0,2024.0,0.0,12.0,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_INCR_CAP_STOCK,+ Increase in Capital Stock,2025.0,2026.0,0.0,7.59,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_LT_DEBT_CAP_LEAS_PAYMENT,+ Repayments of LT Debt,2023.0,2024.0,-5132.21,-36494.87,7.110946356442937,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_NET_CHG_ST_DEBT_CPTL_LEAS,+ Cash From (Repay) ST Debt,2019.0,2020.0,117.36,1231.08,10.489775051124743,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_NET_CHG_ST_DEBT_CPTL_LEAS,+ Cash From (Repay) ST Debt,2021.0,2022.0,855.71,-1417.09,1.6560400135559943,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_NET_CHG_ST_DEBT_CPTL_LEAS,+ Cash From (Repay) ST Debt,2023.0,2024.0,-200.0,4811.2,24.055999999999997,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_NET_CHG_ST_DEBT_CPTL_LEAS,+ Cash From (Repay) ST Debt,2025.0,2026.0,8339.49,-17156.94,2.0573128572610555,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_NET_CHNG_CASH,Net Changes in Cash,2018.0,2019.0,1769.92,-2970.78,1.6784826432833122,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_NET_CHNG_CASH,Net Changes in Cash,2019.0,2020.0,-2970.78,1739.97,0.5856946660473007,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_NET_CHNG_CASH,Net Changes in Cash,2021.0,2022.0,278.2,2724.31,9.792631200575126,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_NET_CHNG_CASH,Net Changes in Cash,2023.0,2024.0,325.0,2152.44,6.622892307692308,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_NET_CHNG_CASH,Net Changes in Cash,2025.0,2026.0,174.37,-5009.94,28.731662556632447,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_NET_INC,+ Net Income,2023.0,2024.0,2972.45,-15016.68,5.051953775505055,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,CF_NET_INC,+ Net Income,2024.0,2025.0,-15016.68,10470.97,0.6972892809862099,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_NT_CSH_RCVD_PD_FOR_ACQUIS_DIV,+ Net Cash From Acq & Div,2021.0,2022.0,0.0,4304.23,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_NT_CSH_RCVD_PD_FOR_ACQUIS_DIV,+ Net Cash From Acq & Div,2023.0,2024.0,0.0,54496.09,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_STOCK_BASED_COMPENSATION,+ Stock-Based Compensation,2019.0,2020.0,1.07,30.84,28.822429906542055,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,CF_STOCK_BASED_COMPENSATION,+ Stock-Based Compensation,2024.0,2025.0,49.62,-91.67,1.8474405481660623,True,False,SIGN_FLIP
+cash_flow,Glenmark,CF_STOCK_BASED_COMPENSATION,+ Stock-Based Compensation,2025.0,2026.0,-91.67,268.05,2.9240754881640667,True,False,SIGN_FLIP
+cash_flow,Glenmark,DISPOSAL_OF_FIXED_INTANG,+ Disp in Fixed & Intang,2021.0,2022.0,0.0,15.8,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,DISPOSAL_OF_FIXED_INTANG,+ Disp in Fixed & Intang,2022.0,2023.0,15.8,572.29,36.220886075949366,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,FREE_CASH_FLOW_EQUITY,Free Cash Flow to Equity,2018.0,2019.0,2342.98,-5434.14,2.3193283766826864,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_EQUITY,Free Cash Flow to Equity,2019.0,2020.0,-5434.14,899.58,0.16554229372080956,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_EQUITY,Free Cash Flow to Equity,2020.0,2021.0,899.58,-118.8,0.13206162876008803,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_EQUITY,Free Cash Flow to Equity,2021.0,2022.0,-118.8,-10524.75,88.59217171717172,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,FREE_CASH_FLOW_EQUITY,Free Cash Flow to Equity,2022.0,2023.0,-10524.75,3098.52,0.2944031924748806,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_EQUITY,Free Cash Flow to Equity,2023.0,2024.0,3098.52,-49341.54,15.924228341272608,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,FREE_CASH_FLOW_PER_SH,Free Cash Flow per Basic Share,2018.0,2019.0,14.1758,-6.3548,0.4482851056025057,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_PER_SH,Free Cash Flow per Basic Share,2019.0,2020.0,-6.3548,5.8339,0.9180304651601938,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_PER_SH,Free Cash Flow per Basic Share,2020.0,2021.0,5.8339,-1.0932,0.18738751092750988,True,False,SIGN_FLIP
+cash_flow,Glenmark,FREE_CASH_FLOW_PER_SH,Free Cash Flow per Basic Share,2022.0,2023.0,-0.8243,-13.3731,16.22358364673056,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,FREE_CASH_FLOW_PER_SH,Free Cash Flow per Basic Share,2025.0,2026.0,-65.4881,67.9558,1.0376816551403996,True,False,SIGN_FLIP
+cash_flow,Glenmark,INC_DEC_IN_OT_OP_AST_LIAB_DETAIL,+ Inc (Dec) in Other,2018.0,2019.0,705.52,5206.12,7.37912461730355,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,INC_DEC_IN_OT_OP_AST_LIAB_DETAIL,+ Inc (Dec) in Other,2020.0,2021.0,3224.87,-1341.27,0.41591443996192096,True,False,SIGN_FLIP
+cash_flow,Glenmark,INC_DEC_IN_OT_OP_AST_LIAB_DETAIL,+ Inc (Dec) in Other,2021.0,2022.0,-1341.27,1914.25,1.4271921387938298,True,False,SIGN_FLIP
+cash_flow,Glenmark,INC_DEC_IN_OT_OP_AST_LIAB_DETAIL,+ Inc (Dec) in Other,2023.0,2024.0,1494.32,-12526.04,8.38243481985117,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,INC_DEC_IN_OT_OP_AST_LIAB_DETAIL,+ Inc (Dec) in Other,2025.0,2026.0,-6575.56,20556.69,3.126226511506244,True,False,SIGN_FLIP
+cash_flow,Glenmark,NON_CASH_ITEMS_DETAILED,+ Non-Cash Items,2018.0,2019.0,73.18,-3293.79,45.00942880568461,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,NON_CASH_ITEMS_DETAILED,+ Non-Cash Items,2022.0,2023.0,-1003.06,3963.85,3.9517576216776664,True,False,SIGN_FLIP
+cash_flow,Glenmark,NON_CASH_ITEMS_DETAILED,+ Non-Cash Items,2024.0,2025.0,7983.22,-1028.43,0.12882395825243448,True,False,SIGN_FLIP
+cash_flow,Glenmark,NON_CASH_ITEMS_DETAILED,+ Non-Cash Items,2025.0,2026.0,-1028.43,17872.12,17.378061705706756,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,OTHER_FIN_AND_DEC_CAP,+ Other Financing Activities,2018.0,2019.0,0.0,-318.85,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,OTHER_FIN_AND_DEC_CAP,+ Other Financing Activities,2021.0,2022.0,0.0,-573.88,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,OTHER_FIN_AND_DEC_CAP,+ Other Financing Activities,2024.0,2025.0,0.0,4771.72,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,OTHER_INVESTING_ACT_DETAILED,+ Other Investing Activities,2018.0,2019.0,-2.04,5296.23,2596.191176470588,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,OTHER_INVESTING_ACT_DETAILED,+ Other Investing Activities,2022.0,2023.0,151.62,-10.75,0.07090093655190607,True,False,SIGN_FLIP
+cash_flow,Glenmark,OTHER_INVESTING_ACT_DETAILED,+ Other Investing Activities,2023.0,2024.0,-10.75,-95.81,8.912558139534884,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,OTHER_INVESTING_ACT_DETAILED,+ Other Investing Activities,2025.0,2026.0,-379.11,306.17,0.8076020152462347,True,False,SIGN_FLIP
+cash_flow,Glenmark,OTHER_NON_CASH_ADJ_LESS_DETAILED,+ Other Non-Cash Adj,2018.0,2019.0,-17.46,-3294.86,188.70904925544102,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,OTHER_NON_CASH_ADJ_LESS_DETAILED,+ Other Non-Cash Adj,2022.0,2023.0,-1082.22,3896.11,3.600109035131489,True,False,SIGN_FLIP
+cash_flow,Glenmark,OTHER_NON_CASH_ADJ_LESS_DETAILED,+ Other Non-Cash Adj,2024.0,2025.0,7933.6,-936.76,0.11807502268831299,True,False,SIGN_FLIP
+cash_flow,Glenmark,OTHER_NON_CASH_ADJ_LESS_DETAILED,+ Other Non-Cash Adj,2025.0,2026.0,-936.76,17604.07,18.792508219821514,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,PROC_FR_REPAYMNTS_BOR_DETAILED,+ Cash From (Repayment) Debt,2020.0,2021.0,-746.55,189.67,0.25406201861898065,True,False,SIGN_FLIP
+cash_flow,Glenmark,PROC_FR_REPAYMNTS_BOR_DETAILED,+ Cash From (Repayment) Debt,2021.0,2022.0,189.67,-10307.97,54.34686560868877,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,PROC_FR_REPAYMNTS_BOR_DETAILED,+ Cash From (Repayment) Debt,2022.0,2023.0,-10307.97,6299.69,0.6111474907280483,True,False,SIGN_FLIP
+cash_flow,Glenmark,PROC_FR_REPAYMNTS_BOR_DETAILED,+ Cash From (Repayment) Debt,2023.0,2024.0,6299.69,-31683.67,5.029401446737856,True,True,SIGN_FLIP_AND_JUMP
+cash_flow,Glenmark,PROC_FR_REPAYMNTS_BOR_DETAILED,+ Cash From (Repayment) Debt,2024.0,2025.0,-31683.67,6932.72,0.21881051027232643,True,False,SIGN_FLIP
+cash_flow,Glenmark,PROC_FR_REPAYMNTS_BOR_DETAILED,+ Cash From (Repayment) Debt,2025.0,2026.0,6932.72,-23573.42,3.4003132969454986,True,False,SIGN_FLIP
+cash_flow,Glenmark,PROC_FR_REPURCH_EQTY_DETAILED,+ Cash (Repurchase) of Equity,2021.0,2022.0,0.0,10118.54,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,PROC_FR_REPURCH_EQTY_DETAILED,+ Cash (Repurchase) of Equity,2023.0,2024.0,0.0,12.0,inf,False,True,MAGNITUDE_JUMP
+cash_flow,Glenmark,PROC_FR_REPURCH_EQTY_DETAILED,+ Cash (Repurchase) of Equity,2025.0,2026.0,0.0,7.59,inf,False,True,MAGNITUDE_JUMP

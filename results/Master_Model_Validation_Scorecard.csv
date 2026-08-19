@@ -1,0 +1,6 @@
+ValidationLayer,Score,Status
+Beta estimation stability,84.1784889959253,ACCEPTABLE
+Covariance-model robustness,94.27953020617,STRONG
+Expected-return robustness - Sample,88.2078196707083,ACCEPTABLE
+Expected-return robustness - Shrinkage,87.0323595364978,ACCEPTABLE
+GARCH estimation governance,100,STRONG

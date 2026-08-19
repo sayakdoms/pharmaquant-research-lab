@@ -1,0 +1,2 @@
+PreferredModel,PreferredGovernanceScore,PreferredClippingRate,PreferredPriceP05,PreferredPriceMedian,PreferredPriceP95,PreferredProbabilityTop3,PreferredProbabilityRank5,SelectionRule
+Empirical Bootstrap,95.0,0.074785,307.05530591567305,3230.863116788288,5684.436125479948,0.1535,0.02696,Highest governance score among models with clipping <=10%

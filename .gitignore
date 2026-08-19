@@ -1,0 +1,50 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Office temporary files
+~$*.xlsx
+~$*.xlsm
+~$*.docx
+~$*.pptx
+
+# Restricted/licensed source data
+data/raw/
+bloomberg_reference/
+
+# Conservative public-repository policy:
+# processed datasets derived from licensed source material stay local.
+data/processed/
+
+# Large simulation path dumps
+results/Glenmark_Stochastic_Simulation_Paths.csv
+results/Stochastic_Model_Comparison_Paths_11A.csv
+results/Final_Bootstrap_Simulation_Paths_11B.csv

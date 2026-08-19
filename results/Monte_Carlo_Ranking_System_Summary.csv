@@ -1,0 +1,2 @@
+Simulations,RandomSeed,WeightDistribution,BaseReplicationStatus,MaximumBaseReplicationError,BaseRank1Company,MostFrequentMonteCarloLeader,LeaderProbability,MeanCompanyRankStdDev,MonteCarloRankingRobustnessScore
+20000,20260819,Dirichlet(alpha=2 for each pillar),PASS,7.105427357601002e-15,Sun Pharma,Sun Pharma,0.8331,0.6870087495723602,82.824781260691

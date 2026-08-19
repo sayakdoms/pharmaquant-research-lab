@@ -1,0 +1,2 @@
+WeightSimulations,RankingConvergenceStatus,MaxRank1ProbabilityChange50kTo100k,FundamentalSimulationPaths,HistoricalFundamentalObservations,LedoitWolfShrinkage,FundamentalClippingRate,PEMeanReversionStrength,RandomSeed,SimulationStatus
+100000,STRONGLY CONVERGED,7.999999999999999e-05,50000,30,0.0924914767533512,0.3037,0.5,20260819,REVIEW

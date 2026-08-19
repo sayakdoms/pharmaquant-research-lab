@@ -1,0 +1,8 @@
+Metric,Value
+Best OOS Strategy,Rolling Sample Max Sharpe
+Best OOS CAGR,26.11%
+Best OOS Sharpe,0.941
+Benchmark CAGR,21.03%
+Benchmark Sharpe,0.926
+Best Tail Model,Filtered Historical Simulation
+Best Tail Coverage Rate,92.9%

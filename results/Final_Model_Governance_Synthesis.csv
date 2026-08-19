@@ -1,0 +1,2 @@
+DataReadinessScore,MATLABModelConfidence,FundamentalValuationRobustness,MonteCarloRankingRobustness,FinalQAPassRate,FinalGovernanceScore,TotalQAChecks,PassedQAChecks,FailedQAChecks,GovernanceStatus
+97.75,90.73963968186028,83.14000000000001,82.824781260691,100.0,91.27086617260328,67,67,0,STRONG / PUBLICATION READY

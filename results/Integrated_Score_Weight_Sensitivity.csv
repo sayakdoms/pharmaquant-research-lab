@@ -1,0 +1,26 @@
+Company,Scenario,Score,Rank
+Sun Pharma,Balanced,76.58333333333331,1.0
+Lupin,Balanced,66.99999999999999,2.0
+Cipla,Balanced,56.999999999999986,3.0
+Dr Reddy's,Balanced,46.416666666666664,5.0
+Glenmark,Balanced,49.98986486486485,4.0
+Sun Pharma,GrowthTilt,78.16666666666669,1.0
+Lupin,GrowthTilt,64.83333333333334,2.0
+Cipla,GrowthTilt,55.66666666666668,3.0
+Dr Reddy's,GrowthTilt,45.16666666666668,5.0
+Glenmark,GrowthTilt,54.15990990990991,4.0
+Sun Pharma,QualityTilt,81.16666666666669,1.0
+Lupin,QualityTilt,66.08333333333334,2.0
+Cipla,QualityTilt,58.66666666666668,3.0
+Dr Reddy's,QualityTilt,44.66666666666668,5.0
+Glenmark,QualityTilt,47.40990990990991,4.0
+Sun Pharma,ValueTilt,67.66666666666667,2.0
+Lupin,ValueTilt,72.08333333333333,1.0
+Cipla,ValueTilt,57.16666666666667,3.0
+Dr Reddy's,ValueTilt,52.16666666666667,4.0
+Glenmark,ValueTilt,44.89639639639639,5.0
+Sun Pharma,RiskAware,80.0,1.0
+Lupin,RiskAware,62.08333333333333,2.0
+Cipla,RiskAware,58.166666666666664,3.0
+Dr Reddy's,RiskAware,48.833333333333336,5.0
+Glenmark,RiskAware,48.90990990990991,4.0

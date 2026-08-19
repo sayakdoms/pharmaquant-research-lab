@@ -1,0 +1,2 @@
+OriginalPhase10GovernanceScore,RankConvergenceScore,PreferredStochasticModelGovernance,FinalBootstrapCalibrationScore,PostSimulationQAPassRate,UpdatedGovernanceScore,PostSimulationChecks,PostSimulationChecksPassed,PostSimulationChecksFailed,FinalStochasticModel,FinalPEMeanReversion,FinalClippingRate,UpdatedGovernanceStatus
+91.27086617260328,99.2,95.0,100,100.0,93.89251970356196,44,44,0,Empirical Bootstrap,0.5,0.07579,STRONG / PUBLICATION READY

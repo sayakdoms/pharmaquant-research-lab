@@ -1,0 +1,9 @@
+Metric,Value,Unit
+Controlled beta stability,84.1784889959253,/100
+Portfolio covariance robustness,94.27953020617,/100
+Expected-return robustness - sample,88.2078196707083,/100
+Expected-return robustness - shrinkage,87.0323595364978,/100
+Rolling Sample Max-Sharpe OOS CAGR,26.110780612978,%
+Rolling Sample Max-Sharpe OOS Sharpe,0.941151370684462,ratio
+NIFTY Pharma OOS CAGR,21.0275341088311,%
+NIFTY Pharma OOS Sharpe,0.926282026491326,ratio

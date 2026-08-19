@@ -1,0 +1,35 @@
+Metric,Value
+Price observations,1306
+Volume observations,1306
+Benchmark observations,1306
+Risk-free observations,1210
+Fundamental observations,5
+Price duplicate dates,0
+Volume duplicate dates,0
+Benchmark duplicate dates,0
+Risk-free duplicate dates,0
+Missing price values,0
+Missing volume values,0
+Missing benchmark values,0
+Missing risk-free values,0
+Invalid/non-positive prices,0
+Invalid benchmark values,0
+Negative volume values,0
+Zero volume values,0
+Price-volume calendar alignment (%),100
+Price-benchmark calendar alignment (%),100
+Price-only calendar dates,0
+Volume-only calendar dates,0
+Price dates absent from benchmark,0
+Benchmark dates absent from prices,0
+Weekend observations,0
+All-price stale candidates,69
+Price-volume stale candidates,69
+Fully confirmed stale dates,69
+Extreme return flags,0
+Fundamental missing values,0
+Fundamental duplicate tickers,0
+Government yield minimum (%),6.122
+Government yield mean (%),6.89362727272727
+Government yield maximum (%),7.617
+Data quality score,97

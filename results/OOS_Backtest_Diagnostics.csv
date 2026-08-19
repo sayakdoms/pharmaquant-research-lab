@@ -1,0 +1,2 @@
+RollingWindowDays,MaximumWeight,Rebalances,MeanRollingShrinkage,MeanExpandingShrinkage,MinRollingShrinkage,MaxRollingShrinkage,BaselineTransactionCostBps
+504,0.4,37,0.498900579527326,0.5,0.487928984341512,0.5,10

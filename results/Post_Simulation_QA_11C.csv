@@ -1,0 +1,45 @@
+Category,Check,Status,Observed,Expected
+File Integrity,phase10_governance exists,PASS,Final_Model_Governance_Synthesis.csv,Required file exists
+File Integrity,phase10_qa exists,PASS,Final_Analytical_QA_Checks.csv,Required file exists
+File Integrity,convergence exists,PASS,Monte_Carlo_Rank_Convergence_100K.csv,Required file exists
+File Integrity,leadership_100k exists,PASS,Monte_Carlo_Leadership_100K.csv,Required file exists
+File Integrity,simulation_governance exists,PASS,Stochastic_Simulation_Governance.csv,Required file exists
+File Integrity,model_comparison exists,PASS,Stochastic_Model_Comparison_11A.csv,Required file exists
+File Integrity,preferred_model exists,PASS,Stochastic_Preferred_Model_11A.csv,Required file exists
+File Integrity,final_bootstrap_sensitivity exists,PASS,Final_Bootstrap_Valuation_Sensitivity_11B.csv,Required file exists
+File Integrity,final_stochastic_model exists,PASS,Final_Stochastic_Model_11B.csv,Required file exists
+Prior Governance,Phase 10 retained zero failed QA checks,PASS,0,0
+Prior Governance,Phase 10 retained 100% QA pass rate,PASS,100.0,100
+Monte Carlo Convergence,50k to 100k Rank-1 probabilities change <= 0.5%,PASS,0.008000%,<= 0.500000%
+Monte Carlo Convergence,100k leadership probabilities sum to 1,PASS,1.0,1.0
+Monte Carlo Convergence,Sun Pharma remains most frequent 100k leader,PASS,Sun Pharma,Sun Pharma
+Stochastic Model Selection,Empirical Bootstrap selected as preferred model,PASS,Empirical Bootstrap,Empirical Bootstrap
+Stochastic Model Selection,Preferred model clipping <= 10%,PASS,7.48%,<= 10%
+Stochastic Model Selection,At least one stochastic specification passes hard governance,PASS,1,>= 1
+Stochastic Model Selection,Preferred model governance score >= 90,PASS,95.0,>= 90
+Final Stochastic Engine,Final engine remains Empirical Bootstrap,PASS,Empirical Bootstrap,Empirical Bootstrap
+Final Stochastic Engine,Final central P/E mean reversion remains pre-specified 50%,PASS,0.5,0.5
+Final Stochastic Engine,Final fundamental clipping <= 10%,PASS,7.58%,<= 10%
+Final Stochastic Engine,Calibration status is robust,PASS,ROBUST WITH VALUATION SENSITIVITY,ROBUST WITH VALUATION SENSITIVITY
+Sensitivity Integrity,25/50/75% valuation calibrations all present,PASS,"[0.25, 0.5, 0.75]","[0.25, 0.5, 0.75]"
+Sensitivity Integrity,Integrated-score median sensitivity <= 5 points,PASS,0.4054054054054106,<= 5
+Sensitivity Integrity,Top-3 probability sensitivity <= 5 percentage points,PASS,0.49%,<= 5%
+Sensitivity Integrity,Price sensitivity is explicitly non-zero,PASS,1397.3517671512154,> 0
+Probability Integrity,"ProbabilityPositiveReturn lies in [0,1]",PASS,0.80864,0 <= probability <= 1
+Probability Integrity,"ProbabilityLoss20Pct lies in [0,1]",PASS,0.13732,0 <= probability <= 1
+Probability Integrity,"ProbabilityGain20Pct lies in [0,1]",PASS,0.68178,0 <= probability <= 1
+Probability Integrity,"ProbabilityAboveConsensusTarget lies in [0,1]",PASS,0.79888,0 <= probability <= 1
+Probability Integrity,"ProbabilityScoreAbove50 lies in [0,1]",PASS,0.74268,0 <= probability <= 1
+Probability Integrity,"ProbabilityTop3 lies in [0,1]",PASS,0.15226,0 <= probability <= 1
+Probability Integrity,"ProbabilityRank4 lies in [0,1]",PASS,0.82112,0 <= probability <= 1
+Probability Integrity,"ProbabilityRank5 lies in [0,1]",PASS,0.02662,0 <= probability <= 1
+Probability Integrity,Top3 + Rank4 + Rank5 probabilities sum to 1,PASS,0.9999999999999999,1.0
+Distribution Integrity,Price quantiles ordered P05 <= P50 <= P95,PASS,"307.06, 3225.59, 5684.44",Ascending quantiles
+Distribution Integrity,Score quantiles ordered P05 <= P50 <= P95,PASS,"47.96, 52.42, 62.42",Ascending quantiles
+Presentation Integrity,P37_Monte_Carlo_Rank1_Convergence.html exists,PASS,P37_Monte_Carlo_Rank1_Convergence.html,HTML figure exists
+Presentation Integrity,P44_Stochastic_Model_Clipping_Comparison.html exists,PASS,P44_Stochastic_Model_Clipping_Comparison.html,HTML figure exists
+Presentation Integrity,P47_Stochastic_Model_Governance_Ranking.html exists,PASS,P47_Stochastic_Model_Governance_Ranking.html,HTML figure exists
+Presentation Integrity,P49_PE_Mean_Reversion_Price_Sensitivity.html exists,PASS,P49_PE_Mean_Reversion_Price_Sensitivity.html,HTML figure exists
+Presentation Integrity,P50_Final_Bootstrap_Price_Quantiles.html exists,PASS,P50_Final_Bootstrap_Price_Quantiles.html,HTML figure exists
+Presentation Integrity,P51_Final_Bootstrap_Rank_Sensitivity.html exists,PASS,P51_Final_Bootstrap_Rank_Sensitivity.html,HTML figure exists
+Presentation Integrity,P53_Final_Bootstrap_Score_Quantiles.html exists,PASS,P53_Final_Bootstrap_Score_Quantiles.html,HTML figure exists

@@ -1,0 +1,9 @@
+FindingID,Finding
+1,Glenmark sector beta replicates Bloomberg closely.
+2,Beta is most sensitive to benchmark choice and lookback horizon.
+3,Covariance shrinkage improves numerical conditioning.
+4,Expected-return uncertainty remains more material than covariance-model uncertainty.
+5,Rolling Sample Max-Sharpe generated the strongest OOS portfolio growth.
+6,NIFTY Pharma remained highly competitive on risk-adjusted performance and drawdown.
+7,Gaussian constant-volatility VaR materially underestimates several optimized portfolio tails.
+8,Filtered Historical Simulation provides the strongest overall heavy-tail VaR coverage.
